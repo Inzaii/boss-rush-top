@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boss Rush Live: загальний топ</title><meta name="description" content="Рейтинг глядачів, які разом б'ються з босами в прямому ефірі TikTok."><meta name="theme-color" content="#171022">
+<meta property="og:title" content="Boss Rush Live: загальний топ"><meta property="og:image" content="hero.webp">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 2l4 9 9 1-7 6 2 10-8-5-8 5 2-10-7-6 9-1z' fill='%23ffb340'/></svg>">
+<link rel="preload" href="fonts/dela-gothic-one-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Boss Rush Live</h1><p id="sum"></p></header>
+<main>
+  <ol id="podium" aria-label="Перші троє"></ol>
+  <a id="tt" class="btn" hidden>Битися в ефірі</a>
+  <div id="bar"><div role="group" aria-label="Період"><button data-k="t" aria-pressed="true">За весь час</button><button data-k="s" aria-pressed="false">Останній ефір</button></div><input id="q" type="search" placeholder="Знайти себе за ніком" aria-label="Пошук за ніком"></div>
+  <ol id="list"></ol><p id="msg" role="status"></p><button id="more" class="btn" hidden>Показати ще</button>
+  <section id="skins" hidden><h2>Скіни за подарунки</h2><p>Скін гарантований і лишається назавжди. Дорожчий подарунок дає більшого героя, важчу броню й довший меч.</p><ul id="tiers"></ul><p>Звичайні скіни безкоштовні: вони випадають учасникам за перемогу над босом.</p></section>
+</main>
+<footer id="upd"></footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
